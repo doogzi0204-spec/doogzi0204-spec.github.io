@@ -1,0 +1,2 @@
+Browser-side OCR: @ocr-web/core 0.2.1 (MIT), ONNX Runtime Web 1.31.1 (MIT), PP-OCRv5 models from bent2685/ocr-web v0.1.1 (Apache-2.0, originally PaddlePaddle/PaddleOCR).
+All photographs are decoded and recognized on the visitor device. These public files are inference code and weights only.

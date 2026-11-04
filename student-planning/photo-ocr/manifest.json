@@ -1,0 +1,58 @@
+{
+  "LICENSE-onnxruntime.txt": {
+    "bytes": 1073,
+    "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+  },
+  "ort-wasm-simd-threaded.wasm": {
+    "bytes": 14848852,
+    "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d"
+  },
+  "ppocrv5_rec.onnx": {
+    "bytes": 16557276,
+    "sha256": "18eda85c91de8f569c35e0e0e8d4b7177e8f0ef46a066d1f9d8ae04996867078"
+  },
+  "worker.js": {
+    "bytes": 1462,
+    "sha256": "958004b823479ac01a4ee306e006cdd426ab651a03af2810f0da570667d25f1f"
+  },
+  "ort.wasm.min.mjs": {
+    "bytes": 53725,
+    "sha256": "c21d9c326d453a4a61398270c804d5979e118540597cb0c07f7b3d64e6098234"
+  },
+  "ppocrv5_dict.txt": {
+    "bytes": 74012,
+    "sha256": "d1979e9f794c464c0d2e0b70a7fe14dd978e9dc644c0e71f14158cdf8342af1b"
+  },
+  "index.js": {
+    "bytes": 2001,
+    "sha256": "ba30cb033408849ae0463700347a4594d6dea2b868a3d0c0760d6d33182639e4"
+  },
+  "chunk-5MGQAOZE.js": {
+    "bytes": 22379,
+    "sha256": "48ba589d228ae4b50d5a41816af62a23a8cf45aa4cd7ba24a82a1b853d68bd20"
+  },
+  "ort-wasm-simd-threaded.mjs": {
+    "bytes": 24738,
+    "sha256": "30ed0b5cd1182ede931fea448afb567d4dc705ec957af09f108a2be5f770dac3"
+  },
+  "NOTICE.txt": {
+    "bytes": 292,
+    "sha256": "9cf921dcbb4b2d501c8f846d3904411e55b879bd5b0174a691cc4ef9ccf35346"
+  },
+  "loader.mjs": {
+    "bytes": 3208,
+    "sha256": "334408c035cc08d7a56282fb969fe34161a0ca3b5fd22d46a8345de94446e3f1"
+  },
+  "ppocrv5_det.onnx": {
+    "bytes": 4819576,
+    "sha256": "34c3923180271102580a1287bad09f57536a6813b512b4b2d5de29bf8cd9d81a"
+  },
+  "LICENSE-PaddleOCR.txt": {
+    "bytes": 11376,
+    "sha256": "3840c5c0c61c294264d2dd77b8777be6ddd90121ef4e0e64abcd22edea581d6e"
+  },
+  "LICENSE-ocr-web.txt": {
+    "bytes": 1077,
+    "sha256": "7fc5d5ad431383b7a72d8c6e8b6ee62f50466f898739af87716fb266da053d9a"
+  }
+}
